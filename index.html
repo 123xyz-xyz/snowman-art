@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>雪人艺术 · Snowman Art</title>
+<style>
+  :root {
+    --sky-1: #dff1ff;
+    --sky-2: #a9d4f2;
+    --ink: #1c2b3a;
+    --muted: #5b7186;
+    --card: rgba(255, 255, 255, 0.72);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+    font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: linear-gradient(180deg, var(--sky-1) 0%, var(--sky-2) 100%);
+  }
+  .card {
+    width: min(880px, 100%);
+    background: var(--card);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 24px;
+    box-shadow: 0 24px 60px rgba(28, 68, 110, 0.18);
+    overflow: hidden;
+  }
+  .frame {
+    padding: 28px;
+    background: linear-gradient(180deg, #eaf6ff 0%, #ffffff 100%);
+  }
+  .frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(28, 68, 110, 0.14);
+  }
+  .meta {
+    padding: 28px 32px 32px;
+    border-top: 1px solid rgba(28, 68, 110, 0.08);
+  }
+  h1 { font-size: 26px; letter-spacing: 0.5px; }
+  .sub { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.7; }
+  .tags { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .tag {
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #eaf4ff;
+    color: #2b6ca3;
+    border: 1px solid #cfe4f7;
+  }
+  footer { margin-top: 22px; font-size: 13px; color: var(--muted); }
+  footer a { color: #2b6ca3; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="frame">
+      <img src="snowman.png" alt="可爱的卡通雪人插画">
+    </div>
+    <div class="meta">
+      <h1>雪人艺术 · Snowman Art</h1>
+      <p class="sub">一张手绘卡通风格的雪人插画：经典三球造型，红色围巾与针织帽，橙色胡萝卜鼻，背景是柔和飘雪的冬季天空。</p>
+      <div class="tags">
+        <span class="tag">插画</span>
+        <span class="tag">雪人</span>
+        <span class="tag">冬日</span>
+        <span class="tag">PNG · 1024×1024</span>
+      </div>
+      <footer>
+        托管于 <a href="https://github.com/123xyz-xyz/snowman-art">GitHub · 123xyz-xyz/snowman-art</a>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
